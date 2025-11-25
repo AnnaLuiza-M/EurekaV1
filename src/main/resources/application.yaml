@@ -1,0 +1,15 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  client:
+    # O próprio servidor NÃO se registra em ninguém
+    register-with-eureka: false
+    fetch-registry: false
+  server:
+    # (opcional) tempo de limpeza de instâncias mortas
+    eviction-interval-timer-in-ms: 60000
